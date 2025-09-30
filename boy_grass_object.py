@@ -2,7 +2,7 @@ from pico2d import *
 import random
 class Grass:
     def __init__(self):
-        self.image =lead_image('grass.png')
+        self.image =load_image('grass.png')
     def draw(self):
         self.image.draw(400,30)
     def update(self):pass
@@ -29,10 +29,10 @@ def handle_events():
         elif event.type == SDL_KEYDOWN and event.key == SDLK_ESCAPE:
             running = False
 
-def reset_wolrd():
+def reset_world():
     global running
     global grass
-    global boy
+    global team
     running =  True
     grass=Grass()
     team=[Boy()for i in range(10)]
@@ -46,7 +46,7 @@ def render_world():
     clear_canvas()
     grass.draw()
     for boy in team:
-    boy.draw()
+        boy.draw()
     update_canvas()
 
 
