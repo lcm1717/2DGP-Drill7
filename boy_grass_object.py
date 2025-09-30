@@ -66,6 +66,8 @@ def render_world():
     grass.draw()
     for boy in team:
         boy.draw()
+    for ball in ball:
+        ball.draw()
     update_canvas()
 
 
