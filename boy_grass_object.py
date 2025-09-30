@@ -18,7 +18,10 @@ class Boy:
     def draw(self):
         self.image.clip_draw(self.frame * 100, 0, 100, 100, self.x, self.y)
         self.x,self.y= random.randint(100,700),90
-
+        self.frame=random.randint(0,7)
+class Ball:
+    def __init__(self):
+        self.image=load_image('ball21x21.png')
 
 
 def handle_events():
