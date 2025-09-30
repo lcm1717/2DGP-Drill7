@@ -22,18 +22,22 @@ class Boy:
 class Ball:
     def __init__(self):
         self.x,self.y= random.randint(0,800),599
-        self.speed= random.randint(1,3)
+        self.speed= random.randint(2,5)
         if random.choice([True, False]):
             self.image= load_image('ball21x21.png')
-            self.width,height=21,21
-        elif:
+            self.width,self.height=21,21
+            self.speed=2
+        else:
             self.image= load_image('ball41x41.png')
             self.width,self.height=41,41
+            self.speed=4
     def update(self):
         if self.y>self.height/2:
             self.y-=self.speed
+
     def draw(self):
         self.image.draw(self.x,self.y)
+
 def handle_events():
     global running
     events = get_events()
@@ -47,18 +51,18 @@ def reset_world():
     global running
     global grass
     global team
-    global ball
+    global sbball
 
     running =  True
     grass=Grass()
     team=[Boy()for i in range(10)]
-    ball=[Ball()for i in range(20)]
+    sbball=[Ball()for i in range(20)]
 
 def update_world():
     grass.update()
     for boy in team:
         boy.update()
-    for ball in ball:
+    for ball in sbball:
         ball.update()
     pass
 def render_world():
@@ -66,7 +70,7 @@ def render_world():
     grass.draw()
     for boy in team:
         boy.draw()
-    for ball in ball:
+    for ball in sbball:
         ball.draw()
     update_canvas()
 
