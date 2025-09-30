@@ -15,7 +15,9 @@ def handle_events():
 
 def reset_wolrd()
     global running
+    global grass
     running =  True
+    grass=Grass()
 
 def update_world()
     pass
