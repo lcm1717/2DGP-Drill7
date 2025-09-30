@@ -84,6 +84,6 @@ while running:
     handle_events()
     update_world()
     render_world()
-    delay(0.05)
+    delay(0.09)
 
 close_canvas()
