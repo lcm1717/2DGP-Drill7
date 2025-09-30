@@ -17,6 +17,12 @@ def reset_wolrd()
     global running
     running =  True
 
+def update_world()
+    pass
+def render_world():
+    clear_canas()
+    update_canvas()
+
 
 open_canvas()
 
