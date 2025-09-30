@@ -29,18 +29,22 @@ def handle_events():
         elif event.type == SDL_KEYDOWN and event.key == SDLK_ESCAPE:
             running = False
 
-def reset_wolrd()
+def reset_wolrd():
     global running
     global grass
+    global boy
     running =  True
     grass=Grass()
+    boy=Boy()
 
 def update_world()
     grass.update()
+    boy.update()
     pass
 def render_world():
     clear_canvas()
     grass.draw()
+    boy.draw()
     update_canvas()
 
 
