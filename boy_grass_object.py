@@ -19,7 +19,7 @@ class Boy:
         self.image.clip_draw(self.frame * 100, 0, 100, 100, self.x, self.y)
         self.x,self.y= random.randint(100,700),90
         self.frame=random.randint(0,7)
-class Ball:
+class small_big_ball:
     def __init__(self):
         self.x,self.y= random.randint(0,800),599
 
@@ -53,27 +53,27 @@ def reset_world():
     global running
     global grass
     global team
-    global sbball
+    global ball
 
     running =  True
     grass=Grass()
     team=[Boy()for i in range(10)]
-    sbball=[Ball()for i in range(20)]
+    ball=[small_big_ball()for i in range(20)]
 
 def update_world():
     grass.update()
     for boy in team:
         boy.update()
-    for ball in sbball:
-        ball.update()
+    for small_big_ball in ball:
+        small_big_ball.update()
     pass
 def render_world():
     clear_canvas()
     grass.draw()
     for boy in team:
         boy.draw()
-    for ball in sbball:
-        ball.draw()
+    for small_big_ball in ball:
+        small_big_ball.draw()
     update_canvas()
 
 
