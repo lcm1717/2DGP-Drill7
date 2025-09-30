@@ -2,7 +2,6 @@ from pico2d import *
 import random
 
 
-# Game object class here
 
 
 def handle_events():
@@ -14,11 +13,12 @@ def handle_events():
         elif event.type == SDL_KEYDOWN and event.key == SDLK_ESCAPE:
             running = False
 
-
+def reset_wolrd()
+    global running
+    running =  True
 
 
 open_canvas()
-
 
 
 close_canvas()
