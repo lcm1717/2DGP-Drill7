@@ -20,9 +20,11 @@ def reset_wolrd()
     grass=Grass()
 
 def update_world()
+    grass.update()
     pass
 def render_world():
-    clear_canas()
+    clear_canvas()
+    grass.draw()
     update_canvas()
 
 
