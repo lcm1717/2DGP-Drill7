@@ -52,7 +52,7 @@ def reset_world():
     running =  True
     grass=Grass()
     team=[Boy()for i in range(10)]
-    ball=[Ball()for i in range(20)]
+    ball=[Ball(random.choice([smallball,bigball]))for i in range(20)]
 
 def update_world():
     grass.update()
