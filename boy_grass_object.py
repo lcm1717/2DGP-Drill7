@@ -17,6 +17,7 @@ class Boy:
         self.x+=5
     def draw(self):
         self.image.clip_draw(self.frame * 100, 0, 100, 100, self.x, self.y)
+        self.x,self.y= random.randint(100,700),90
 
 
 
