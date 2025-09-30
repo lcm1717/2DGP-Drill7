@@ -30,8 +30,8 @@ class Ball:
             self.image= load_image('ball41x41.png')
             self.width,self.height=41,41
     def update(self):
-        self
-
+        if self.y>self.height/2:
+            self.y-=self.speed
     def draw(self):
         self.image.draw(self.x,self.y)
 def handle_events():
@@ -58,6 +58,8 @@ def update_world():
     grass.update()
     for boy in team:
         boy.update()
+    for ball in ball:
+        ball.update()
     pass
 def render_world():
     clear_canvas()
