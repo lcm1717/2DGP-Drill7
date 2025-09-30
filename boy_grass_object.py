@@ -21,8 +21,10 @@ class Boy:
         self.frame=random.randint(0,7)
 class Ball:
     def __init__(self):
-        self.image=load_image('ball21x21.png')
-
+        self.x,self.y= random.randint(100,800),600
+        self.speed= random.randint(1,3)
+    def update(self):
+        if
 
 def handle_events():
     global running
