@@ -22,15 +22,17 @@ class Boy:
 class Ball:
     def __init__(self):
         self.x,self.y= random.randint(0,800),599
-        self.speed= random.randint(2,5)
+
         if random.choice([True, False]):
             self.image= load_image('ball21x21.png')
             self.width,self.height=21,21
-            self.speed=2
+            self.speed=random.randint(1,10)
+
         else:
             self.image= load_image('ball41x41.png')
             self.width,self.height=41,41
-            self.speed=4
+            self.speed = random.randint(1, 12)
+
     def update(self):
         if self.y>self.height/2:
             self.y-=self.speed
