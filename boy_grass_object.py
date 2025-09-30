@@ -35,15 +35,17 @@ def reset_wolrd():
     global boy
     running =  True
     grass=Grass()
-    boy=Boy()
+    team=[Boy()for i in range(10)]
 
-def update_world()
+def update_world():
     grass.update()
-    boy.update()
+    for boy in team:
+        boy.update()
     pass
 def render_world():
     clear_canvas()
     grass.draw()
+    for boy in team:
     boy.draw()
     update_canvas()
 
