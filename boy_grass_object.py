@@ -21,11 +21,14 @@ class Boy:
         self.frame=random.randint(0,7)
 class Ball:
     def __init__(self):
-        self.x,self.y= random.randint(100,800),600
+        self.x,self.y= random.randint(0,800),599
         self.speed= random.randint(1,3)
-    def update(self):
-        if
-
+        if ball_size==smallball:
+            self.image= load_image('ball21x21.png')
+            self.width,height=41,41
+        elif ball_size==bigball:
+            self.image= load_image('ball41x41.png')
+            self.width,self.height=81,81
 def handle_events():
     global running
     events = get_events()
@@ -39,9 +42,12 @@ def reset_world():
     global running
     global grass
     global team
+    global ball
+
     running =  True
     grass=Grass()
     team=[Boy()for i in range(10)]
+    ball=[Ball()for i in range(20)]
 
 def update_world():
     grass.update()
