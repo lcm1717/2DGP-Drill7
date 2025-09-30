@@ -20,15 +20,20 @@ class Boy:
         self.x,self.y= random.randint(100,700),90
         self.frame=random.randint(0,7)
 class Ball:
-    def __init__(self):
+    def __init__(self,size):
         self.x,self.y= random.randint(0,800),599
         self.speed= random.randint(1,3)
-        if ball_size==smallball:
+        if size==smallball:
             self.image= load_image('ball21x21.png')
-            self.width,height=41,41
-        elif ball_size==bigball:
+            self.width,height=21,21
+        elif size==bigball:
             self.image= load_image('ball41x41.png')
-            self.width,self.height=81,81
+            self.width,self.height=41,41
+    def update(self):
+        self
+
+    def draw(self):
+        self.image.draw(self.x,self.y)
 def handle_events():
     global running
     events = get_events()
